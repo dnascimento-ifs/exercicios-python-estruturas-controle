@@ -5,10 +5,12 @@ desconsidere-o.
 """
 
 soma = 0
+cont = 0
 
 for i in range(0, 6):
     num = int(input(f'Informe o {i + 1}º valor: '))
     if num % 2 == 0:
         soma += num
+        cont += 1
 
-print(f'A soma dos pares vale {soma}')
+print(f'A soma dos {cont} pares vale {soma}')

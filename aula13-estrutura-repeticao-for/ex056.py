@@ -9,12 +9,13 @@ quant = 0
 nome_homem_mais_velho = ''
 quant_mulheres_menos20 = 0
 
-for i in range(0, 5):
-    nome = str(input(f'Informe o nome da {i + 1}º pessoa: ')).strip()
-    idade = int(input(f'Informe a idade da {i + 1}º pessoa: '))
-    sexo = str(input(f'Informe o sexo da {i + 1}º pessoa [M/F]: ')).upper().strip()
+for i in range(0, 4):
+    print(f'{"=" * 10} {i + 1} PESSOA {"=" * 10}')
+    nome = str(input(f'Informe o nome: ')).strip()
+    idade = int(input(f'Informe a idade: '))
+    sexo = str(input(f'Informe o sexo [M/F]: ')).upper().strip()
 
-    media_idade = idade
+    media_idade += idade
     quant += 1
 
     if sexo == 'M':
@@ -36,5 +37,5 @@ for i in range(0, 5):
 media_idade = media_idade / quant
 
 print(f'Média de Idade: {media_idade:.2f}')
-print(f'Nome do Homem Mais Velho: {nome_homem_mais_velho}')
+print(f'Nome do Homem Mais Velho ({maior_idade} anos): {nome_homem_mais_velho}')
 print(f'Quantidade de mulheres com Menos de 20 anos: {quant_mulheres_menos20}')

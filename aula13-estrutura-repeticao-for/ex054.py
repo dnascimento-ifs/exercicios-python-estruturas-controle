@@ -11,7 +11,7 @@ quant_not_maiores_idade = 0
 ano_atual = date.today().year
 
 for i in range(0, 7):
-    ano_nascimento = int(input('Informe seu ano de nascimento: '))
+    ano_nascimento = int(input(f'Informe o ano de nascimento da {i + 1}º pessoa: '))
 
     idade = ano_atual - ano_nascimento
 
